@@ -1,28 +1,28 @@
 class Aikb < Formula
   desc "Command-line client for AI KB knowledge bases, built for agents"
   homepage "https://ai-kb.matherly.net/docs/05-clients/02-cli"
-  version "2026.12.29"
+  version "2026.12.29.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/aikb_v#{version}_darwin_arm64.tar.gz"
-      sha256 "1356d9bf3495a51c2f64927755fbee3ecc7d0c851efdc0a747563f9186df4104"
+      sha256 "92cb6790a2d4ffce2ced474ffd2eb76e1ef3356d1e9c83845e065e099115c6ae"
     end
     on_intel do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/aikb_v#{version}_darwin_amd64.tar.gz"
-      sha256 "230268d5bfb36e6cef97815fde34836d28820791a91a78cc0de81263ab913f3a"
+      sha256 "d18baf034ab2c0e54ae806cfaba3a3b30c2a953ea4e17a7bd06d3d3762fd2a95"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/aikb_v#{version}_linux_arm64.tar.gz"
-      sha256 "16821a08bb2df2bed7521edd80676f235bec69beaa7310a75d0472addbd4f876"
+      sha256 "3d0c5a24050f1b80201ebacd7cfd2819bb603e2a6e30893eb20f4c6508060f69"
     end
     on_intel do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/aikb_v#{version}_linux_amd64.tar.gz"
-      sha256 "4da37a491f349dbf4fbbbe4f9e989a39c4bb739606474fdfbd8d17a6a993a4c5"
+      sha256 "7486906f8a291d432681d30eec45fd3a57882a4fa901e9080d9383fd2d91d6cc"
     end
   end
 
