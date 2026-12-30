@@ -1,28 +1,28 @@
 class AiKbLite < Formula
   desc "Knowledge base management system, single-binary Lite edition"
   homepage "https://github.com/jrmatherly/ai-kb"
-  version "2026.12.29.1"
+  version "2026.12.30"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/ai-kb-lite_v#{version}_darwin_arm64.tar.gz"
-      sha256 "e321f5af91e99ce9ac662a103651351736c5fde0da38b930868fc97d901cbd47"
+      sha256 "82a2c00969e681e44521343a28ca1fd4a2f94f9c7898fdddc75d69e5fa6bac96"
     end
     on_intel do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/ai-kb-lite_v#{version}_darwin_amd64.tar.gz"
-      sha256 "2fcacb1dfafa00897bec34ba9f4a41f5cb3954276be2817d149891a6807622b6"
+      sha256 "0abbf4de4c044ef3225743272aa318d832cd4b831a457a5e49a6f4bbe7cc4646"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/ai-kb-lite_v#{version}_linux_arm64.tar.gz"
-      sha256 "e5eccd545ece80ad8cafc597e99dfac4c92b9b3375e51d1229380019ccd53ab3"
+      sha256 "486005b0c482ee3e3b403a245bb6ac4b5bf61bfb6b18ea6827ed91e29fb98381"
     end
     on_intel do
       url "https://github.com/jrmatherly/ai-kb/releases/download/v#{version}/ai-kb-lite_v#{version}_linux_amd64.tar.gz"
-      sha256 "952772842130b64ae94afea58949660c14fdd0c376ce726a06cf82dd8c71eda9"
+      sha256 "30ac4175818672b7ffef8db42011edc21df5c36d7083e26b361c235e826de77c"
     end
   end
 
