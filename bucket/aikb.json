@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.29",
+  "version": "2026.12.29.1",
   "description": "Command-line client for AI KB knowledge bases, built for agents",
   "homepage": "https://ai-kb.matherly.net/docs/05-clients/02-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jrmatherly/ai-kb/releases/download/v2026.12.29/aikb_v2026.12.29_windows_amd64.zip",
-      "hash": "51ad47c1b08daa1626b02795c74bbf6e70356cecc8f119c2b1574aebe3a7d423"
+      "url": "https://github.com/jrmatherly/ai-kb/releases/download/v2026.12.29.1/aikb_v2026.12.29.1_windows_amd64.zip",
+      "hash": "d0a9277647d6b2e00fc6b5fa78334107ba0c7401e9a0064c2cb5e1ab8a834f14"
     },
     "arm64": {
-      "url": "https://github.com/jrmatherly/ai-kb/releases/download/v2026.12.29/aikb_v2026.12.29_windows_arm64.zip",
-      "hash": "c1da27a850cd608003fcb41d96c5c422fb96cb6cf070846e84f5d9f0b6d0c12c"
+      "url": "https://github.com/jrmatherly/ai-kb/releases/download/v2026.12.29.1/aikb_v2026.12.29.1_windows_arm64.zip",
+      "hash": "ed97d558e5347678cc03fb1d762b77655ee099ae40a9af84a27d9780fe03fbc0"
     }
   },
   "bin": "aikb.exe",
